@@ -1,6 +1,6 @@
 # data-quality-agent
 
-Agente que confere a qualidade dos dados de vendas de um restaurante. Você pede em português, ele verifica o banco, mostra os problemas do mais grave para o menos grave e sugere a correção quando há resposta certa. **Nada é gravado sem a sua aprovação.**
+Agente que confere a qualidade dos dados de vendas de um restaurante. Ele verifica o banco, mostra os problemas do mais grave para o menos grave e sugere a correção quando há resposta certa. **Nada é gravado sem a sua aprovação.**
 
 ## Como funciona
 
@@ -67,15 +67,14 @@ Exemplo de pedido: `verifique a tabela de vendas e liste quais são as irregular
 
 ## Dados
 
-Dataset "Restaurant Sales - Dirty Data for Cleaning Training", de Ahmed Mohamed, no Kaggle, licença [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Dataset [Restaurant Sales - Dirty Data for Cleaning Training](https://www.kaggle.com/datasets/ahmedmohamed2003/restaurant-sales-dirty-data-for-cleaning-training), de Ahmed Mohamed, no Kaggle, licença [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-O original já tinha campos vazios. Inseri outros erros de propósito (`inject-errors.js`) para conferir se o agente os encontrava. Os arquivos CSV deste repositório são o original e versões modificadas por mim, sob a mesma licença.
+O original tinha somente erros de campos vazios. Inseri outros erros de propósito (`inject-errors.js`) para conferir se o agente os encontrava. Os arquivos CSV deste repositório são o original e versões modificadas por mim, sob a mesma licença.
 
 ## Limitações
 
-- Funciona só com a tabela `restaurant_sales`. As regras, o cardápio e as correções foram escritos para essas vendas: "total = preço x quantidade" é certo aqui, mas não vale para outra tabela. Analisar outras tabelas exigiria escrever as regras de cada uma.
-- As respostas do agente variam e podem conter erros: confira os números antes de agir.
-- Há um agente só e não há interface web.
+- O agente funciona somente com a tabela `restaurant_sales`, pois as regras de qualidade, o cardápio e as correções foram definidos especificamente para ela.
+- Como todo modelo de linguagem, o agente pode alucinar, ou seja, apresentar informações que não vieram do banco. Confira os dados antes de aprovar uma alteração.
 
 ## O que aprendi
 
