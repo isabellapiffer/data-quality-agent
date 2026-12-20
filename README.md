@@ -1,6 +1,15 @@
+<div align="center">
+
 # data-quality-agent
 
 Agente que confere a qualidade dos dados de vendas de um restaurante. Ele verifica o banco, mostra os problemas do mais grave para o menos grave e sugere a correção quando há resposta certa. **Nada é gravado sem a sua aprovação.**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?logo=modelcontextprotocol&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?logo=googlegemini&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+
+</div>
 
 ## Como funciona
 
@@ -76,7 +85,7 @@ O original tinha somente erros de campos vazios. Inseri outros erros de propósi
 - O agente funciona somente com a tabela `restaurant_sales`, pois as regras de qualidade, o cardápio e as correções foram definidos especificamente para ela.
 - Como todo modelo de linguagem, o agente pode alucinar, ou seja, apresentar informações que não vieram do banco. Confira os dados antes de aprovar uma alteração.
 
-## O que aprendi
+## Conceitos aplicados
 
 - **Criar um servidor MCP:** oferecer a consulta e a correção dos dados do banco como ferramentas que uma IA consegue usar.
 - **Criar um agente:** programar o ciclo em que o modelo pede uma ferramenta, meu código executa e devolve o resultado, até ele responder.
