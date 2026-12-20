@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "data-quality-agent": {
+      "command": "node",
+      "args": ["--env-file=.env", "server.js"]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+node_modules/
+.env
+answer_key.md
+injected_errors.csv
+price_errors.sql

@@ -1,0 +1,16 @@
+{
+  "restaurant_sales": [
+    {"rule": "O total deve ser preço vezes quantidade", "check": "wrong_product", "column": "order_total", "factors": ["price", "quantity"]},
+    {"rule": "O pedido não pode se repetir", "check": "duplicate", "column": "order_id"},
+    {"rule": "A quantidade deve ser maior que zero", "check": "out_of_range", "column": "quantity", "operator": ">", "limit": "0"},
+    {"rule": "O preço deve ser maior que zero e menor que 100", "check": "out_of_range", "column": "price", "operator": ">", "limit": "0"},
+    {"rule": "O preço deve ser maior que zero e menor que 100", "check": "out_of_range", "column": "price", "operator": "<", "limit": "100"},
+    {"rule": "O preço deve ser o do cardápio", "check": "unexpected_value", "column": "price", "key_column": "item"},
+    {"rule": "A data da venda não pode ser no futuro", "check": "out_of_range", "column": "order_date", "operator": "<=", "limit": "today"},
+    {"rule": "Preço, quantidade e total devem estar preenchidos", "check": "empty", "column": "price"},
+    {"rule": "Preço, quantidade e total devem estar preenchidos", "check": "empty", "column": "quantity"},
+    {"rule": "Preço, quantidade e total devem estar preenchidos", "check": "empty", "column": "order_total"},
+    {"rule": "O item deve estar preenchido", "check": "empty", "column": "item"},
+    {"rule": "A forma de pagamento deve estar preenchida", "check": "empty", "column": "payment_method"}
+  ]
+}
